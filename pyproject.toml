@@ -1,0 +1,63 @@
+[tool.poetry]
+name = "logistics-backend"
+version = "0.1.0"
+description = "AI Logistics Control Tower Backend"
+authors = ["Your Name <you@example.com>"]
+
+[tool.poetry.dependencies]
+python            = "^3.11"
+
+# API
+fastapi           = "^0.111.0"
+uvicorn           = {extras = ["standard"], version = "^0.30.0"}
+pydantic          = "^2.7.0"
+pydantic-settings = "^2.3.0"
+
+# Database
+sqlalchemy        = "^2.0.30"
+asyncpg           = "^0.29.0"
+alembic           = "^1.13.0"
+
+# Cache & Queue
+redis             = "^5.0.0"
+celery            = "^5.4.0"
+
+# Auth
+python-jose       = {extras = ["cryptography"], version = "^3.3.0"}
+passlib           = {extras = ["bcrypt"], version = "^1.7.4"}
+
+# ML
+scikit-learn      = "^1.5.0"
+xgboost           = "^2.0.0"
+torch             = "^2.3.0"
+numpy             = "^1.26.0"
+pandas            = "^2.2.0"
+ortools           = "^9.10.0"
+
+# AI Copilot
+langchain         = "^0.2.0"
+langchain-openai  = "^0.1.0"
+langgraph         = "^0.1.0"
+faiss-cpu         = "^1.8.0"
+openai            = "^1.35.0"
+
+# Integrations
+httpx             = "^0.27.0"
+twilio            = "^9.2.0"
+
+# Observability
+structlog         = "^24.2.0"
+prometheus-fastapi-instrumentator = "^7.0.0"
+
+[tool.poetry.dev-dependencies]
+pytest            = "^8.2.0"
+pytest-asyncio    = "^0.23.0"
+httpx             = "^0.27.0"
+faker             = "^25.0.0"
+locust            = "^2.29.0"
+ruff              = "^0.4.0"
+mypy              = "^1.10.0"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
